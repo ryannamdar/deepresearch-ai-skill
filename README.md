@@ -61,3 +61,7 @@ This project is free and open source. If you find it useful, optional donations 
 - **Polygon PoS:** POL and compatible assets on Polygon
 
 Always select the correct network before sending. Sending assets on the wrong network may result in loss. Donations are voluntary and do not provide additional features or support guarantees.
+
+## Automated checks
+
+GitHub Actions checks the skill metadata, required documentation files, and relative README links on relevant pushes and pull requests.
