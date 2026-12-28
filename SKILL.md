@@ -1,5 +1,5 @@
 ---
-name: DeepResearch AI
+name: deepresearch-ai-skill
 description: A rigorous research assistant for investigating complex questions, discovering and evaluating sources, verifying claims, synthesizing evidence, and producing clear, cited reports.
 ---
 
